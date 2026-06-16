@@ -1,0 +1,6 @@
+{
+  "name": "Shareable Galaxy Love",
+  "description": "একটি ক্লায়েন্ট-সাইড থ্রিডি গ্যালাক্সি অ্যানিমেশন কাস্টমাইজেশন, শেয়ারিং এবং ডাউনলোড করার রোমান্টিক ড্যাশবোর্ড।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
